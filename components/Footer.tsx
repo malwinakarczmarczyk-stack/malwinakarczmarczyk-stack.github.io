@@ -98,7 +98,7 @@ export default function Footer() {
             href="/polityka-prywatnosci/"
             className="text-xs text-neutral-600 hover:text-primary-light transition-colors"
           >
-            Polityka prywatności
+            Polityka prywatności i cookies
           </Link>
         </div>
       </div>
