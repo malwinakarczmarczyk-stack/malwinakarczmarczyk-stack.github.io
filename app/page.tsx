@@ -90,7 +90,7 @@ export default function HomePage() {
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover"
+                  className="object-contain"
                 />
               </div>
             </div>
@@ -98,7 +98,7 @@ export default function HomePage() {
             {/* Text content */}
             <div className="order-1 lg:order-2">
               <h1 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl text-neutral-900 mb-4 sm:mb-6 leading-tight">
-                Masz dość ciągłego bycia na diecie i poczucia, że znów zawiodłaś?
+                Masz dość kolejnych diet i ciągłego zaczynania od nowa?
               </h1>
               <p className="font-body text-base sm:text-lg text-neutral-600 mb-6 sm:mb-8 max-w-lg">
                 Od lat pomagam kobietom zadbać o zdrowie, realizować cele
