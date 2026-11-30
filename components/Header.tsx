@@ -23,7 +23,7 @@ export default function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-neutral-200">
+    <header className="sticky top-0 z-50 bg-white border-b border-neutral-200">
       <a href="#main-content" className="skip-link">
         Przejdź do treści
       </a>
@@ -86,7 +86,10 @@ export default function Header() {
 
         {/* Mobile navigation */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden fixed inset-0 top-16 bg-white z-40 animate-slide-in">
+          <div
+            className="lg:hidden fixed inset-x-0 top-16 bottom-0 bg-white z-[60] shadow-xl overflow-y-auto"
+            style={{ backgroundColor: "#FFFFFF" }}
+          >
             <div className="flex flex-col p-6 gap-4">
               {NAV_ITEMS.map((item) => (
                 <Link
