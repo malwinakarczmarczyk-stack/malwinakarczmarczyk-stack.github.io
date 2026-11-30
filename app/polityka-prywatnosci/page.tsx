@@ -72,11 +72,11 @@ export default function PrivacyPolicyPage() {
               przez usługodawcę zabezpieczeń prawnych.
             </p>
             <p className="mt-3">
-              Formularz kontaktowy na stronie nie jest obecnie podłączony do
-              systemu wysyłki i nie przekazuje wpisanych danych administratorowi.
-              Aby skontaktować się w sprawie konsultacji, napisz bezpośrednio na
-              podany adres e-mail lub zadzwoń. Proszę nie przesyłać e-mailem
-              szczegółowych informacji o stanie zdrowia.
+              Formularz kontaktowy otwiera domyślną aplikację pocztową z przygotowaną
+              wiadomością. Dane trafiają do administratora dopiero po jej
+              wysłaniu przez Ciebie. Jeśli aplikacja pocztowa się nie otworzy,
+              napisz bezpośrednio na podany adres e-mail lub zadzwoń. Proszę nie
+              przesyłać e-mailem szczegółowych informacji o stanie zdrowia.
             </p>
           </section>
 
@@ -103,9 +103,8 @@ export default function PrivacyPolicyPage() {
               odpowiedzi i obsługi sprawy. Jeżeli kontakt prowadzi do współpracy
               lub jest potrzebny do ustalenia, dochodzenia albo obrony roszczeń,
               dane mogą być przechowywane przez okres wymagany do tych celów i
-              wynikający z przepisów. Dane wprowadzone do niepodłączonego
-              formularza pozostają w przeglądarce użytkownika i nie są wysyłane
-              do administratora za pośrednictwem strony.
+              wynikający z przepisów. Dane wpisane w formularzu nie są wysyłane na serwer strony; zostają
+              przekazane do aplikacji pocztowej dopiero po wybraniu opcji wysłania wiadomości.
             </p>
           </section>
 
