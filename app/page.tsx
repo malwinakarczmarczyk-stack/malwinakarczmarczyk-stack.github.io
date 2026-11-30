@@ -79,11 +79,11 @@ export default function HomePage() {
     <>
       {/* Hero Section */}
       <section className="min-h-[80vh] flex items-center bg-gradient-to-br from-background to-primary-light/30">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            {/* Image placeholder */}
-            <div className="order-1 lg:order-1 flex justify-center">
-              <div className="relative w-full max-w-md aspect-[4/5] overflow-hidden rounded-2xl shadow-lg">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-24">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+            {/* Profile photo */}
+            <div className="order-2 lg:order-1 flex justify-center">
+              <div className="relative w-full max-w-[220px] sm:max-w-xs lg:max-w-md aspect-square lg:aspect-[4/5] overflow-hidden rounded-2xl shadow-lg">
                 <Image
                   src="/malwina-kucharska.jpg"
                   alt="Malwina Kucharska, psychodietetyczka"
@@ -96,23 +96,14 @@ export default function HomePage() {
             </div>
 
             {/* Text content */}
-            <div className="order-2 lg:order-2">
-              <h1 className="font-heading font-bold text-4xl md:text-5xl text-neutral-900 mb-6 leading-tight">
-                Odzyskaj wolność
-                <br />
-                w relacji z jedzeniem.
-                <br />
-                <span className="text-primary">
-                  Bez restrykcji i poczucia winy.
-                </span>
+            <div className="order-1 lg:order-2">
+              <h1 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl text-neutral-900 mb-4 sm:mb-6 leading-tight">
+                Masz dość ciągłego bycia na diecie i poczucia, że znów zawiodłaś?
               </h1>
-              <p className="font-body text-lg text-neutral-600 mb-8 max-w-lg">
-                Cześć, jestem Malwina. Pomagam odzyskać zdrową relację z
-                jedzeniem i osiągnąć wymarzoną wagę — bez restrykcyjnych
-                diet i efektu jo-jo. Jestem psychologiem i
-                psychodietetykiem. Od lat wspieram kobiety z PCOS,
-                otyłością, insulinoopornością i ADHD w poprawie zdrowia i
-                odzyskaniu poczucia komfortu we własnym ciele.
+              <p className="font-body text-base sm:text-lg text-neutral-600 mb-6 sm:mb-8 max-w-lg">
+                Od lat pomagam kobietom zadbać o zdrowie, realizować cele
+                sylwetkowe i odzyskać spokój w relacji z jedzeniem oraz
+                własnym ciałem — bez restrykcji i poczucia winy.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link
