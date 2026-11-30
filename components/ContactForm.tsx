@@ -8,14 +8,12 @@ interface FormData {
   email: string;
   subject: string;
   message: string;
-  consent: boolean;
 }
 
 interface FormErrors {
   name?: string;
   email?: string;
   message?: string;
-  consent?: string;
 }
 
 const SUBJECT_OPTIONS = [
@@ -31,7 +29,6 @@ export default function ContactForm() {
     email: "",
     subject: SUBJECT_OPTIONS[0],
     message: "",
-    consent: false,
   });
   const [errors, setErrors] = useState<FormErrors>({});
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -55,21 +52,18 @@ export default function ContactForm() {
       newErrors.message = "Wiadomość musi mieć co najmniej 20 znaków.";
     }
 
-    if (!formData.consent) {
-      newErrors.consent =
-        "Musisz wyrazić zgodę na przetwarzanie danych.";
-    }
-
     setErrors(newErrors);
     return Object.keys(newErrors).length === 0;
   };
 
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (validate()) {
-      // In a real app, this would send data to an API endpoint
-      setIsSubmitted(true);
-    }
+    if (!validate()) return;
+
+    const body = `Imię: ${formData.name}\nE-mail: ${formData.email}\nTemat: ${formData.subject}\n\n${formData.message}`;
+    const mailto = `mailto:dietoterapia.kucharska@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = mailto;
+    setIsSubmitted(true);
   };
 
   const handleChange = (
@@ -83,13 +77,6 @@ export default function ContactForm() {
     }
   };
 
-  const handleCheckbox = (e: ChangeEvent<HTMLInputElement>) => {
-    setFormData((prev) => ({ ...prev, consent: e.target.checked }));
-    if (errors.consent) {
-      setErrors((prev) => ({ ...prev, consent: undefined }));
-    }
-  };
-
   if (isSubmitted) {
     return (
       <div className="bg-primary-light rounded-2xl p-8 text-center">
@@ -97,8 +84,9 @@ export default function ContactForm() {
           Dziękuję!
         </p>
         <p className="font-body text-neutral-900">
-          Twoja wiadomość została wysłana. Odpowiem najszybciej jak to
-          możliwe, zwykle w ciągu 24 godzin.
+          Otworzyła się aplikacja pocztowa z przygotowaną wiadomością.
+          Naciśnij w niej „Wyślij”, aby skontaktować się ze mną. Jeśli aplikacja
+          się nie otworzyła, napisz na dietoterapia.kucharska@gmail.com.
         </p>
       </div>
     );
@@ -210,33 +198,12 @@ export default function ContactForm() {
         )}
       </div>
 
-      {/* Consent */}
-      <div>
-        <label className="flex items-start gap-3 cursor-pointer">
-          <input
-            type="checkbox"
-            checked={formData.consent}
-            onChange={handleCheckbox}
-            className="mt-1 w-4 h-4 accent-primary rounded"
-            aria-describedby={errors.consent ? "consent-error" : undefined}
-          />
-          <span className="font-body text-sm text-neutral-600">
-            Wyrażam zgodę na przetwarzanie moich danych osobowych w celu
-            odpowiedzi na wiadomość.{" "}
-            <a
-              href="/polityka-prywatnosci/"
-              className="text-primary underline hover:text-primary-dark"
-            >
-              Polityka prywatności
-            </a>
-          </span>
-        </label>
-        {errors.consent && (
-          <p id="consent-error" className="text-red-500 text-sm mt-1">
-            {errors.consent}
-          </p>
-        )}
-      </div>
+      <p className="font-body text-sm text-neutral-600">
+        Wysyłając wiadomość, zapoznaję się z{" "}
+        <a href="/polityka-prywatnosci/" className="text-primary underline hover:text-primary-dark">
+          Polityką prywatności i cookies
+        </a>.
+      </p>
 
       {/* Submit */}
       <button
