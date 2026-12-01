@@ -20,19 +20,19 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Malwina Kucharska — Psychodietetyczka",
+    default: "Psychodietetyk online Warszawa | Malwina Kucharska",
     template: "%s | Malwina Kucharska",
   },
   description:
-    "Psychodietetyczka specjalizująca się w pracy z kobietami z otyłością, insulinoopornością i PCOS. Pomagam zbudować zdrową relację z jedzeniem.",
+    "Psychodietetyk online dla kobiet z Warszawy i całej Polski. Wsparcie przy PCOS, insulinooporności, ADHD i trudnej relacji z jedzeniem — bez restrykcyjnych diet.",
   metadataBase: new URL("https://malwinakucharska.pl"),
   openGraph: {
     type: "website",
     locale: "pl_PL",
-    siteName: "Malwina Kucharska — Psychodietetyczka",
-    title: "Malwina Kucharska — Psychodietetyczka",
+    siteName: "Malwina Kucharska — psychodietetyk online",
+    title: "Psychodietetyk online Warszawa | Malwina Kucharska",
     description:
-      "Psychodietetyczka specjalizująca się w pracy z kobietami z otyłością, insulinoopornością i PCOS.",
+      "Psychodietetyk online dla kobiet z Warszawy i całej Polski. Wsparcie przy PCOS, insulinooporności, ADHD i trudnej relacji z jedzeniem.",
   },
 };
 
