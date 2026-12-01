@@ -36,7 +36,7 @@ export default function PcosSupportPage() {
             Masz PCOS lub insulinooporność i jesteś zmęczona kolejnymi dietami?
             Wspieram kobiety w szukaniu zmian, które pasują do ich zdrowia i
             codzienności — bez presji, sztywnych zakazów i obwiniania siebie.
-            Konsultacje prowadzę wyłącznie online, także dla osób z Warszawy.
+            Konsultacje prowadzę wyłącznie online.
           </p>
           <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
             <a
