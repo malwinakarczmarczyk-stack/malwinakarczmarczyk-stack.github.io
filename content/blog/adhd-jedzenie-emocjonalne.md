@@ -65,6 +65,8 @@ ADHD może współwystępować z trudnościami dotyczącymi emocji, organizacji 
 
 Jeśli chcesz wrócić do podstaw, przeczytaj też [Jak rozpoznać głód emocjonalny?](/blog/glod-emocjonalny-5-sygnalow/) oraz [ADHD a jedzenie: dlaczego trudno jeść regularnie?](/blog/adhd-a-jedzenie-regularnosc/).
 
+Jeśli szukasz indywidualnego wsparcia, przeczytaj o [konsultacjach psychodietetycznych online przy ADHD, jedzeniu emocjonalnym i celach sylwetkowych](/psychodietetyk-online-adhd-jedzenie-emocjonalne/).
+
 ### Literatura i zalecenia
 
 1. Karakaya S., Öncü B. *Associations between adult ADHD core symptoms, cognitive flexibility, and emotional eating: a case-control study*. **Frontiers in Psychiatry**. 2026;17:1761915. [doi:10.3389/fpsyt.2026.1761915](https://doi.org/10.3389/fpsyt.2026.1761915).
