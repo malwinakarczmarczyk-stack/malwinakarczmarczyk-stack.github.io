@@ -298,6 +298,14 @@ export default function ServicesPage() {
               );
             })}
           </div>
+          <p className="mt-6 text-center font-body">
+            <Link
+              href="/psychodietetyk-online-pcos-insulinoopornosc/"
+              className="font-semibold text-primary underline underline-offset-4 hover:text-primary-dark"
+            >
+              Zobacz, jak wygląda wsparcie online przy PCOS i insulinooporności
+            </Link>
+          </p>
         </div>
       </section>
 
