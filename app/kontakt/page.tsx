@@ -3,13 +3,13 @@ import { Mail, Phone, MapPin } from "lucide-react";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Kontakt",
+  title: "Kontakt — psychodietetyk online Warszawa",
   description:
-    "Skontaktuj się z psychodietetyczką Malwiną Kucharską. Umów wizytę online lub stacjonarnie w Warszawie.",
+    "Skontaktuj się z psychodietetykiem online Malwiną Kucharską. Konsultacje dla kobiet z Warszawy i całej Polski.",
   openGraph: {
-    title: "Kontakt | Malwina Kucharska",
+    title: "Kontakt — psychodietetyk online Warszawa | Malwina Kucharska",
     description:
-      "Skontaktuj się z psychodietetyczką Malwiną Kucharską. Umów wizytę online lub stacjonarnie.",
+      "Konsultacje psychodietetyczne online dla kobiet z Warszawy i całej Polski. Skontaktuj się z Malwiną Kucharską.",
   },
 };
 
@@ -23,8 +23,7 @@ export default function ContactPage() {
             Kontakt
           </h1>
           <p className="font-body text-lg text-neutral-600 max-w-2xl mx-auto">
-            Masz pytanie? Chcesz umówić wizytę? Napisz lub zarezerwuj termin
-            online.
+            Obecnie prowadzę konsultacje wyłącznie online — dla kobiet z Warszawy i całej Polski. Masz pytanie? Napisz lub zarezerwuj termin online.
           </p>
         </div>
       </section>
@@ -81,7 +80,7 @@ export default function ContactPage() {
                   <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                   <div>
                     <p className="font-body font-medium text-neutral-900 text-sm mb-0.5">
-                      Gabinet
+                      Adres w Warszawie
                     </p>
                     <p className="font-body text-neutral-600">
                       ul. Belwederska 36/38, Warszawa
