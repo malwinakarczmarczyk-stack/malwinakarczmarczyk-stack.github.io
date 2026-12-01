@@ -306,6 +306,14 @@ export default function ServicesPage() {
               Zobacz, jak wygląda wsparcie online przy PCOS i insulinooporności
             </Link>
           </p>
+          <p className="mt-3 text-center font-body">
+            <Link
+              href="/psychodietetyk-online-adhd-jedzenie-emocjonalne/"
+              className="font-semibold text-primary underline underline-offset-4 hover:text-primary-dark"
+            >
+              Zobacz, jak wygląda wsparcie online przy ADHD i jedzeniu emocjonalnym
+            </Link>
+          </p>
         </div>
       </section>
 
