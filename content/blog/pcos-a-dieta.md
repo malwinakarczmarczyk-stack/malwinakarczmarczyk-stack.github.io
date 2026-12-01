@@ -76,6 +76,10 @@ Najlepsza dieta przy PCOS to niekoniecznie keto, dieta bezglutenowa ani gotowy j
 
 PCOS wymaga całościowej opieki. Dieta może być jej częścią, ale nie zastępuje konsultacji lekarskiej, diagnostyki ani zaleconego leczenia. O związku PCOS z insulinoopornością przeczytasz w artykule [PCOS a insulinooporność — jaki jest między nimi związek?](/blog/pcos-insulinoopornosc/). Jeśli chcesz przyjrzeć się swoim nawykom i znaleźć rozwiązania dopasowane do siebie, [umów konsultację psychodietetyczną](/kontakt/).
 
+## Indywidualne wsparcie przy PCOS
+
+Jeśli szukasz indywidualnej pomocy w budowaniu nawyków przy PCOS lub insulinooporności, zobacz, jak wyglądają [konsultacje psychodietetyczne online](/psychodietetyk-online-pcos-insulinoopornosc/).
+
 ## Literatura
 
 1. Teede H. J. i wsp., International PCOS Network. *Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome*. **Human Reproduction**. 2023;38(9):1655–1679. [doi:10.1093/humrep/dead156](https://doi.org/10.1093/humrep/dead156).
