@@ -74,7 +74,7 @@ export default function PcosSupportPage() {
               odchudzania albo niepewności, od czego zacząć.
             </p>
             <p className="mt-4 font-body leading-relaxed text-neutral-700">
-              Nie musisz mieć gotowego celu ani idealnych wyników badań.
+              Nie musisz mieć gotowego celu ani idealnych warunków do zmiany.
               Zaczynamy od Twojej sytuacji, potrzeb i tego, co jest możliwe w
               Twojej codzienności.
             </p>
@@ -87,7 +87,7 @@ export default function PcosSupportPage() {
               <li>• spokojniejsza i bardziej elastyczna relacja z jedzeniem,</li>
               <li>• nawyki żywieniowe dopasowane do Twojego zdrowia i rytmu dnia,</li>
               <li>• trudności z jedzeniem pod wpływem stresu lub emocji,</li>
-              <li>• indywidualne cele zdrowotne lub sylwetkowe — bez obietnic szybkich efektów.</li>
+              <li>• indywidualne cele zdrowotne lub sylwetkowe.</li>
             </ul>
           </div>
         </div>
@@ -141,8 +141,7 @@ export default function PcosSupportPage() {
           <p className="mt-4 font-body leading-relaxed text-neutral-700">
             Spotkanie trwa 60 minut i kosztuje 240 zł. Porozmawiamy o Twoich
             potrzebach i ustalimy, jakie wsparcie może być pomocne. Jeśli masz
-            wyniki badań lub zalecenia lekarza, możesz mieć je pod ręką — nie
-            musisz jednak niczego wysyłać przed spotkaniem.
+            wyniki badań lub zalecenia lekarza, warto je mieć pod ręką.
           </p>
           <p className="mt-4 font-body leading-relaxed text-neutral-700">
             Konsultacja psychodietetyczna nie zastępuje diagnozy ani leczenia
@@ -169,9 +168,12 @@ export default function PcosSupportPage() {
                 Czy przy PCOS muszę schudnąć?
               </h3>
               <p className="mt-2 font-body leading-relaxed text-neutral-700">
-                Nie. Możemy rozmawiać o zdrowiu i nawykach niezależnie od zmiany
-                masy ciała. Jeśli redukcja jest Twoim celem, uwzględnimy go
-                indywidualnie, bez gwarantowania konkretnego wyniku.
+                Nie każda osoba z PCOS potrzebuje redukcji. Zdrowe nawyki mogą wspierać
+                zdrowie także bez spadku wagi. PCOS występuje również u kobiet
+                o niższej masie ciała — samo rozpoznanie PCOS nie jest wskazaniem
+                do odchudzania. Jeśli redukcja jest jednym z Twoich celów,
+                omawiamy ją indywidualnie, biorąc pod uwagę stan zdrowia,
+                preferencje i parametry metaboliczne.
               </p>
             </article>
             <article>
