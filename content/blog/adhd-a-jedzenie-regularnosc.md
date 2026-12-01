@@ -67,6 +67,8 @@ W kolejnej części przeczytasz: [ADHD a jedzenie emocjonalne — jak wspierać 
 
 ADHD może sprawiać, że planowanie, pamiętanie i przygotowywanie posiłków wymaga więcej energii. Zamiast obwiniać się za brak „dyscypliny”, spróbuj uprościć zadanie: ograniczyć liczbę decyzji, korzystać z łatwo dostępnych produktów i szukać rozwiązań dopasowanych do Twojego dnia. Jeśli apetyt zmienił się po włączeniu leków, omów to z lekarzem prowadzącym.
 
+Jeśli chcesz przełożyć te wskazówki na swoją codzienność, zobacz, jak wyglądają [konsultacje psychodietetyczne online przy ADHD i trudnościach z jedzeniem](/psychodietetyk-online-adhd-jedzenie-emocjonalne/).
+
 ### Literatura i zalecenia
 
 1. Stern A., Sharfi K. *Food-Preparation Skills of Adults With ADHD and the Mediating Effect of Executive Functions*. **OTJR: Occupation, Participation and Health**. 2026. [doi:10.1177/15394492261459937](https://doi.org/10.1177/15394492261459937).
