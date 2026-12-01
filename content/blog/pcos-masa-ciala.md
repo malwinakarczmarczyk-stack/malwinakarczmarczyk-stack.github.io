@@ -49,6 +49,10 @@ Dieta to tylko część postępowania. PCOS wymaga całościowej opieki, w tym k
 
 Przy PCOS nie trzeba schudnąć, by zacząć dbać o zdrowie. Zdrowe nawyki mogą przynosić korzyści niezależnie od zmiany masy ciała. Jeżeli redukcja jest Twoim celem, powinna być indywidualną decyzją i częścią wspierającego, możliwego do utrzymania planu — nie warunkiem akceptacji ani leczenia.
 
+## Indywidualne wsparcie przy PCOS
+
+Jeśli szukasz indywidualnej pomocy w budowaniu nawyków przy PCOS lub insulinooporności, zobacz, jak wyglądają [konsultacje psychodietetyczne online](/psychodietetyk-online-pcos-insulinoopornosc/).
+
 ## Literatura
 
 1. Teede H. J. i wsp., International PCOS Network. *Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome*. **Human Reproduction**. 2023;38(9):1655–1679. [doi:10.1093/humrep/dead156](https://doi.org/10.1093/humrep/dead156).
