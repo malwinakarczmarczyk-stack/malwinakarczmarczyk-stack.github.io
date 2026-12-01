@@ -16,9 +16,9 @@ import CtaBand from "@/components/CtaBand";
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Oferta psychodietetyczna — Malwina Kucharska",
+    title: "Oferta psychodietetyczna online Warszawa — Malwina Kucharska",
     description:
-      "Konsultacje i pakiety psychodietetyczne online oraz w Warszawie. Wsparcie dla kobiet z PCOS, insulinoopornością, ADHD, nadwagą i trudną relacją z jedzeniem.",
+      "Konsultacje psychodietetyczne online dla kobiet z Warszawy i całej Polski. Wsparcie przy PCOS, insulinooporności, ADHD, otyłości i trudnej relacji z jedzeniem.",
     openGraph: {
       title: "Oferta psychodietetyczna — Malwina Kucharska",
       description:
@@ -141,7 +141,7 @@ const FAQ_ITEMS = [
   {
     question: "Czy spotkania odbywają się online?",
     answer:
-      "Tak. Możemy spotkać się online albo stacjonarnie w Warszawie. Szczegóły ustalimy przy rezerwacji.",
+      "Tak. Obecnie wszystkie konsultacje odbywają się wyłącznie online. Możesz dołączyć z Warszawy lub dowolnego miejsca w Polsce i za granicą.",
   },
   {
     question: "Na czym polega wsparcie przy ADHD?",
