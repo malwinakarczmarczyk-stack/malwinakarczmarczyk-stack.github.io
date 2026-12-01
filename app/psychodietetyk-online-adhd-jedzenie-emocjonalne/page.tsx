@@ -78,10 +78,7 @@ export default function AdhdSupportPage() {
               codzienności i jak można ją sobie ułatwić.
             </p>
             <p className="mt-4 font-body leading-relaxed text-neutral-700">
-              Jeśli chcesz schudnąć, możemy uwzględnić ten cel, dbając o
-              rozwiązania możliwe do utrzymania. Nie obiecuję konkretnego
-              wyniku ani szybkiej redukcji. Zaczynamy od Twojego zdrowia,
-              potrzeb i tego, co jest realne na tym etapie.
+              Jeśli redukcja jest Twoim celem, przyglądamy się indywidualnej sytuacji i małymi kroczkami wdrażamy zmiany.
             </p>
           </div>
           <div className="rounded-2xl bg-primary-light/20 p-6 sm:p-8">
