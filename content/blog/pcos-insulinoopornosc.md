@@ -47,6 +47,10 @@ Więcej o podejściu do masy ciała przy PCOS przeczytasz w kolejnym artykule z 
 
 PCOS i insulinooporność mogą współwystępować, ale nie są tym samym i nie dotyczą każdej osoby w jednakowym stopniu. Przy PCOS warto omówić z lekarzem ocenę glikemii — wytyczne wskazują OGTT jako najdokładniejszą metodę, a wskaźnik HOMA-IR nie zastępuje diagnostyki. W codziennym żywieniu najlepiej sprawdza się podejście dopasowane do Ciebie, bez nieuzasadnionych restrykcji.
 
+## Indywidualne wsparcie przy PCOS
+
+Jeśli szukasz indywidualnej pomocy w budowaniu nawyków przy PCOS lub insulinooporności, zobacz, jak wyglądają [konsultacje psychodietetyczne online](/psychodietetyk-online-pcos-insulinoopornosc/).
+
 ## Literatura
 
 1. Teede H. J. i wsp., International PCOS Network. *Recommendations From the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome*. **The Journal of Clinical Endocrinology & Metabolism**. 2023;108(10):2447–2469. [doi:10.1210/clinem/dgad463](https://doi.org/10.1210/clinem/dgad463).
