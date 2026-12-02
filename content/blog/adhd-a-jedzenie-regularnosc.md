@@ -63,6 +63,8 @@ Jeśli trudności z jedzeniem mocno wpływają na zdrowie lub codzienne funkcjon
 
 W kolejnej części przeczytasz: [ADHD a jedzenie emocjonalne — jak wspierać siebie bez zakazów?](/blog/adhd-jedzenie-emocjonalne/). Wróć też do tekstu [Jak rozpoznać głód emocjonalny?](/blog/glod-emocjonalny-5-sygnalow/).
 
+Jeśli Twoim celem jest redukcja masy ciała, przeczytaj też, [jak budować nawyki podczas odchudzania przy ADHD](/blog/adhd-a-odchudzanie/) bez dokładania sobie kolejnych restrykcji.
+
 ## Podsumowanie
 
 ADHD może sprawiać, że planowanie, pamiętanie i przygotowywanie posiłków wymaga więcej energii. Zamiast obwiniać się za brak „dyscypliny”, spróbuj uprościć zadanie: ograniczyć liczbę decyzji, korzystać z łatwo dostępnych produktów i szukać rozwiązań dopasowanych do Twojego dnia. Jeśli apetyt zmienił się po włączeniu leków, omów to z lekarzem prowadzącym.
