@@ -30,8 +30,11 @@ export default function AdhdSupportPage() {
             Psychodietetyk online • wsparcie przy ADHD
           </p>
           <h1 className="mb-5 font-heading text-4xl font-bold leading-tight text-neutral-900 md:text-5xl">
-            ADHD, jedzenie emocjonalne i masa ciała — wsparcie bez kolejnej restrykcyjnej diety
+            Psychodietetyk online dla kobiet z ADHD
           </h1>
+          <p className="mx-auto mb-4 max-w-3xl font-body text-xl font-semibold leading-relaxed text-primary-dark">
+            Wsparcie przy jedzeniu emocjonalnym, trudnościach z regularnym jedzeniem i celach sylwetkowych.
+          </p>
           <p className="mx-auto max-w-3xl font-body text-lg leading-relaxed text-neutral-700">
             Odkładasz posiłek, bo pochłonęło Cię zadanie, a później trudno Ci
             zatrzymać się przy jedzeniu? Planowanie i regularność bywają
@@ -58,6 +61,12 @@ export default function AdhdSupportPage() {
           </div>
           <p className="mt-4 font-body text-sm text-neutral-600">
             Konsultacja indywidualna trwa 60 minut.
+          </p>
+          <p className="mt-3 font-body text-sm text-neutral-600">
+            Autorka strony: Malwina Kucharska, psycholog i psychodietetyk.{" "}
+            <Link href="/o-mnie/" className="font-semibold text-primary underline underline-offset-2 hover:text-primary-dark">
+              Poznaj moje wykształcenie i podejście
+            </Link>
           </p>
         </div>
       </section>
@@ -242,6 +251,14 @@ export default function AdhdSupportPage() {
             Więcej praktycznych informacji znajdziesz w artykułach na blogu:
           </p>
           <ul className="mt-5 space-y-3 font-body">
+            <li>
+              <Link
+                className="text-primary underline underline-offset-4"
+                href="/blog/adhd-a-odchudzanie/"
+              >
+                ADHD a odchudzanie: jak budować nawyki bez restrykcyjnej diety?
+              </Link>
+            </li>
             <li>
               <Link
                 className="text-primary underline underline-offset-4"
