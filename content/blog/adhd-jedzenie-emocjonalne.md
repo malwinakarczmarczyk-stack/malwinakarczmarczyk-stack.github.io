@@ -65,6 +65,8 @@ ADHD może współwystępować z trudnościami dotyczącymi emocji, organizacji 
 
 Jeśli chcesz wrócić do podstaw, przeczytaj też [Jak rozpoznać głód emocjonalny?](/blog/glod-emocjonalny-5-sygnalow/) oraz [ADHD a jedzenie: dlaczego trudno jeść regularnie?](/blog/adhd-a-jedzenie-regularnosc/).
 
+Jeśli Twoim celem jest redukcja masy ciała, przeczytaj też, [jak budować nawyki podczas odchudzania przy ADHD](/blog/adhd-a-odchudzanie/).
+
 Jeśli szukasz indywidualnego wsparcia, przeczytaj o [konsultacjach psychodietetycznych online przy ADHD, jedzeniu emocjonalnym i celach sylwetkowych](/psychodietetyk-online-adhd-jedzenie-emocjonalne/).
 
 ### Literatura i zalecenia
